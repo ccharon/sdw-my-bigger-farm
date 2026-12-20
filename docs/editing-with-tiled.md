@@ -1,12 +1,12 @@
 # Editing the map with Tiled
 
-The map is `[CP] Expanded Normal Farm/Assets/Maps/Farm.tmx`. Tiled needs the game's tilesheets next to it. They belong to ConcernedApe, so `.gitignore` keeps them out of this repository.
+The map is `my-bigger-farm/Assets/Maps/Farm.tmx`. Tiled needs the game's tilesheets next to it. They belong to ConcernedApe, so `.gitignore` keeps them out of this repository.
 
 The commands are for Linux with the Steam version of the game. Run them in the root folder of this repository. Set these variables first in every new terminal, and adjust the first line if the game is installed elsewhere:
 
 ```
 GAME="$HOME/.local/share/Steam/steamapps/common/Stardew Valley"
-MAPS="[CP] Expanded Normal Farm/Assets/Maps"
+MAPS="my-bigger-farm/Assets/Maps"
 ```
 
 ## Setup (once per clone)
@@ -73,7 +73,7 @@ The map has no property for the farmhouse, greenhouse, shipping bin, pet bowl, f
 Copy only the map into the installed mod. This needs the variables from the top of this page. Adjust `MOD` if its folder has another name:
 
 ```
-MOD="$GAME/Mods/[CP] Expanded Normal Farm"
+MOD="$GAME/Mods/my-bigger-farm"
 cp "$MAPS/Farm.tmx" "$MOD/Assets/Maps/"
 ```
 
@@ -86,7 +86,7 @@ Then restart the game. The map also changes in existing saves with this farm. Ba
 Set the new version in `manifest.json` and commit it. Then create the zip from the commit, which leaves out the tilesheets:
 
 ```
-git archive -o ExpandedNormalFarm-1.0.0.zip HEAD "[CP] Expanded Normal Farm"
+git archive -o my-bigger-farm-1.0.0.zip HEAD my-bigger-farm
 ```
 
 Publish it as a GitHub release with the version as the tag, e.g. `v1.0.0`. SMAPI uses the latest release for its update alerts.

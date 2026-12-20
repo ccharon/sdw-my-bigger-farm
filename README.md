@@ -8,7 +8,7 @@ A [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915) pack for 
 
 1. Install [SMAPI](https://smapi.io/) 4.1.10 or later.
 2. Install [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915) 2.9.0 or later.
-3. Copy the `[CP] Expanded Normal Farm` folder from this repository or from a [release](https://github.com/ccharon/sdw-my-bigger-farm/releases) into your `Stardew Valley/Mods` folder.
+3. Copy the `my-bigger-farm` folder from this repository or from a [release](https://github.com/ccharon/sdw-my-bigger-farm/releases) into your `Stardew Valley/Mods` folder.
 4. Start a new game and choose "Expanded Normal Farm" as the farm type.
 
 ## Editing the map
