@@ -1,0 +1,8 @@
+.claude/
+.idea/
+*.iml
+*.zip
+
+# the game's tilesheets, only needed next to the map while editing
+**/Assets/Maps/*
+!**/Assets/Maps/Farm.tmx

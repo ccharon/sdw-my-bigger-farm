@@ -1,0 +1,2421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="128" height="128" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="76">
+ <properties>
+  <property name="AllowGrassSurviveInWinter" value="T" />
+  <property name="BusStopEntry" value="128 17" />
+  <property name="ForestEntry" value="65 126" />
+  <property name="FarmHouseFurniture" value="1120 5 4 0 1364 5 4 0 1376 1 10 0 0 4 4 0 1466 1 4 0 1614 3 1 0 1618 6 8 0 1602 5 1 0 1792 8 4 0" />
+  <property name="Outdoors" value="T" />
+  <property name="Warp" value="128 15 BusStop 11 23 128 18 BusStop 11 24 128 16 BusStop 11 23 128 17 BusStop 11 23 63 128 Forest 68 0 64 128 Forest 68 0 65 128 Forest 68 0 40 -1 Backwoods 14 39 41 -1 Backwoods 14 39 34 5 FarmCave 8 11" />
+ </properties>
+ <tileset firstgid="1" name="extra_tiles" tilewidth="16" tileheight="16" tilecount="64" columns="8">
+  <image source="spring_outdoorTileSheet_extra" width="128" height="128" />
+  <tile id="0">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="1">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="2">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="Diggable" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="9">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="10">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="17">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="18">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="25">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+ </tileset>
+ <tileset firstgid="65" name="Paths" tilewidth="16" tileheight="16" tilecount="64" columns="4">
+  <image source="paths" width="64" height="256" />
+ </tileset>
+ <tileset firstgid="129" name="untitled tile sheet" tilewidth="16" tileheight="16" tilecount="1975" columns="25">
+  <image source="spring_outdoorsTileSheet" width="400" height="1264" />
+  <tile id="150">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="151">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+   <animation>
+    <frame tileid="151" duration="950" />
+    <frame tileid="152" duration="950" />
+   </animation>
+  </tile>
+  <tile id="152">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="153">
+   <properties>
+    <property name="Diggable" value="T" />
+   </properties>
+  </tile>
+  <tile id="156">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="175">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="176">
+   <properties>
+    <property name="Diggable" value="T" />
+   </properties>
+  </tile>
+  <tile id="177">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="178">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="179">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="180">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="181">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="182">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="183">
+   <animation>
+    <frame tileid="183" duration="1000" />
+    <frame tileid="1182" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="184">
+   <animation>
+    <frame tileid="184" duration="1000" />
+    <frame tileid="1183" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="185">
+   <animation>
+    <frame tileid="185" duration="1000" />
+    <frame tileid="1184" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="200">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="201">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+   </properties>
+  </tile>
+  <tile id="202">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="203">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="204">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="205">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="206">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="207">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="208">
+   <animation>
+    <frame tileid="208" duration="1000" />
+    <frame tileid="1207" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="209">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+   <animation>
+    <frame tileid="209" duration="1000" />
+    <frame tileid="1208" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="210">
+   <animation>
+    <frame tileid="210" duration="1000" />
+    <frame tileid="1209" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="211">
+   <animation>
+    <frame tileid="211" duration="1000" />
+    <frame tileid="1210" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="225">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="226">
+   <properties>
+    <property name="Diggable" value="T" />
+   </properties>
+  </tile>
+  <tile id="227">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="228">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="229">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="230">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="231">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="234">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="235">
+   <animation>
+    <frame tileid="235" duration="1000" />
+    <frame tileid="1290" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="250">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="251">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="252">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="253">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="254">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="255">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="256">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="258">
+   <animation>
+    <frame tileid="258" duration="1000" />
+    <frame tileid="1257" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="260">
+   <animation>
+    <frame tileid="260" duration="1000" />
+    <frame tileid="1315" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="261">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="275">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="276">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="277">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="278">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="279">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="281">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="283">
+   <animation>
+    <frame tileid="283" duration="1000" />
+    <frame tileid="1312" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="284">
+   <animation>
+    <frame tileid="284" duration="1000" />
+    <frame tileid="1313" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="286">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="288">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </tile>
+  <tile id="289">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </tile>
+  <tile id="300">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="301">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="302">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="303">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="304">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="305">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="306">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="308">
+   <animation>
+    <frame tileid="308" duration="1000" />
+    <frame tileid="1316" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="309">
+   <animation>
+    <frame tileid="309" duration="1000" />
+    <frame tileid="1317" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="311">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="312">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="313">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="314">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="322">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="325">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="326">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="327">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="328">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="329">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="331">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="332">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="337">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="338">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="339">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="347">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="350">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="351">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="352">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="353">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="354">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="355">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="356">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="357">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="375">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="376">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="377">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="378">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="379">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="380">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="381">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="382">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="397">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="400">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="401">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="CanPlantTrees" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="402">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="403">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="404">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="405">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="406">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="407">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="420">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="421">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="422">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="423">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="436">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="456">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="460">
+   <properties>
+    <property name="NoSpawn" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="463">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="471">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="472">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="473">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="480">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="481">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="482">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="488">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="499">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="505">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="506">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="509">
+   <properties>
+    <property name="NoSpawn" value="T" />
+   </properties>
+  </tile>
+  <tile id="512">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="513">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="524">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="530">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="531">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="532">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="534">
+   <properties>
+    <property name="NoSpawn" value="T" />
+   </properties>
+  </tile>
+  <tile id="536">
+   <properties>
+    <property name="Buildable" value="T" />
+   </properties>
+  </tile>
+  <tile id="537">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="538">
+   <properties>
+    <property name="Buildable" value="T" />
+   </properties>
+  </tile>
+  <tile id="549">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="555">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="556">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="557">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="558">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="560">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="561">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="562">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="563">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Trees" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="564">
+   <properties>
+    <property name="Diggable" value="T" />
+   </properties>
+  </tile>
+  <tile id="565">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="566">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="571">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="572">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="573">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="574">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="580">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="581">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="582">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="583">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="585">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="586">
+   <properties>
+    <property name="Buildable" value="T" />
+   </properties>
+  </tile>
+  <tile id="587">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="588">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="589">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="591">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="594">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="595">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="596">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="597">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="598">
+   <properties>
+    <property name="Type" value="Stone" />
+   </properties>
+  </tile>
+  <tile id="599">
+   <properties>
+    <property name="Type" value="Stone" />
+   </properties>
+  </tile>
+  <tile id="606">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="607">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="608">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="610">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="611">
+   <properties>
+    <property name="Buildable" value="T" />
+   </properties>
+  </tile>
+  <tile id="612">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="613">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="614">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="615">
+   <properties>
+    <property name="Buildable" value="T" />
+   </properties>
+  </tile>
+  <tile id="616">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="618">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="619">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="621">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="622">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="623">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="624">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="633">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="634">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="635">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="636">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="645">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="654">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="655">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="656">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="657">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="658">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="659">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="670">
+   <properties>
+    <property name="Buildable" value="T" />
+    <property name="NoSpawn" value="Tree" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="680">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="681">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="682">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="683">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="684">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="685">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="704">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="705">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+   </properties>
+  </tile>
+  <tile id="706">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="707">
+   <properties>
+    <property name="Buildable" type="bool" value="true" />
+    <property name="Type" value="Grass" />
+   </properties>
+  </tile>
+  <tile id="720">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="745">
+   <properties>
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="779">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="780">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="781">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="782">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="809">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="812">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Stone" />
+   </properties>
+  </tile>
+  <tile id="834">
+   <properties>
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="838">
+   <properties>
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Stone" />
+   </properties>
+  </tile>
+  <tile id="859">
+   <properties>
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="860">
+   <properties>
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="884">
+   <properties>
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="885">
+   <properties>
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="910">
+   <properties>
+    <property name="Passable" value="T" />
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1186">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1187">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1188">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1211">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1212">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1213">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1227">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1228">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1229">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1230">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1231">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1237">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1238">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1239">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1240">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1241">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1242">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1243">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1244">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1245">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1246">
+   <properties>
+    <property name="Passable" value="F" />
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1247">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1248">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1249">
+   <properties>
+    <property name="Passable" value="F" />
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1252">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1253">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1254">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1255">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1256">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1263">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1264">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1265">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1266">
+   <properties>
+    <property name="Passable" value="F" />
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1267">
+   <properties>
+    <property name="Passable" value="F" />
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1268">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1269">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1270">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1271">
+   <properties>
+    <property name="Passable" value="F" />
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1272">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1273">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1274">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1277">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1278">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1279">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1280">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1281">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1293">
+   <animation>
+    <frame tileid="1293" duration="500" />
+    <frame tileid="1294" duration="500" />
+    <frame tileid="1295" duration="500" />
+    <frame tileid="1296" duration="500" />
+   </animation>
+  </tile>
+  <tile id="1297">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1298">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1299">
+   <properties>
+    <property name="Passable" value="F" />
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1302">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1303">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1304">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1305">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1306">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1318">
+   <animation>
+    <frame tileid="1318" duration="450" />
+    <frame tileid="1319" duration="450" />
+    <frame tileid="1320" duration="450" />
+    <frame tileid="1321" duration="450" />
+   </animation>
+  </tile>
+  <tile id="1322">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1323">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1324">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="1637">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1638">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1639">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1662">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1663">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1664">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1687">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1688">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1689">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1937">
+   <properties>
+    <property name="NoFurniture" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </tile>
+  <tile id="1957">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1958">
+   <properties>
+    <property name="Type" value="Wood" />
+   </properties>
+  </tile>
+  <tile id="1962">
+   <properties>
+    <property name="NoFurniture" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </tile>
+  <tile id="1963">
+   <properties>
+    <property name="NoFurniture" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </tile>
+  <tile id="1964">
+   <properties>
+    <property name="NoFurniture" value="T" />
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Stone" />
+    <property name="placeable" value="F" />
+   </properties>
+  </tile>
+  <tile id="1965">
+   <properties>
+    <property name="NoFurniture" value="T" />
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Stone" />
+    <property name="placeable" value="f" />
+   </properties>
+  </tile>
+  <tile id="1966">
+   <properties>
+    <property name="NoFurniture" value="T" />
+    <property name="NoSpawn" value="All" />
+    <property name="Type" value="Stone" />
+    <property name="placeable" value="f" />
+   </properties>
+  </tile>
+ </tileset>
+ <tileset firstgid="2104" name="v16_Outdoors2" tilewidth="16" tileheight="16" tilecount="1120" columns="16">
+  <image source="spring_outdoorsTileSheet2" width="256" height="1120" />
+  <tile id="816">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="817">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="820">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="821">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="822">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="832">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="833">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="834">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="835">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="836">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="837">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="838">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="848">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="849">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="850">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="851">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="852">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="853">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="854">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="864">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="865">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="866">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="867">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="868">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="869">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="870">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="880">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="881">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="882">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="883">
+   <properties>
+    <property name="Water" value="T" />
+   </properties>
+  </tile>
+  <tile id="896">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="897">
+   <animation>
+    <frame tileid="897" duration="1000" />
+    <frame tileid="929" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="912">
+   <animation>
+    <frame tileid="912" duration="1000" />
+    <frame tileid="944" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="913">
+   <animation>
+    <frame tileid="913" duration="1000" />
+    <frame tileid="945" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="930">
+   <animation>
+    <frame tileid="930" duration="1000" />
+    <frame tileid="931" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="960">
+   <animation>
+    <frame tileid="960" duration="1000" />
+    <frame tileid="992" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="961">
+   <properties>
+    <property name="Diggable" value="T" />
+    <property name="Type" value="Dirt" />
+   </properties>
+  </tile>
+  <tile id="976">
+   <animation>
+    <frame tileid="976" duration="1000" />
+    <frame tileid="1008" duration="1000" />
+   </animation>
+  </tile>
+  <tile id="977">
+   <animation>
+    <frame tileid="977" duration="1000" />
+    <frame tileid="1009" duration="1000" />
+   </animation>
+  </tile>
+ </tileset>
+ <layer id="1" name="Back" width="128" height="128">
+  <data encoding="base64" compression="zlib">
+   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
+  </data>
+ </layer>
+ <objectgroup id="2" name="Back">
+  <object id="1" name="TileData" x="640" y="0" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="2" name="TileData" x="656" y="0" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="3" name="TileData" x="640" y="16" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="4" name="TileData" x="656" y="16" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="5" name="TileData" x="640" y="32" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="6" name="TileData" x="656" y="32" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="7" name="TileData" x="640" y="48" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="8" name="TileData" x="656" y="48" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="9" name="TileData" x="640" y="64" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="10" name="TileData" x="656" y="64" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="11" name="TileData" x="544" y="80" width="16" height="16">
+   <properties>
+    <property name="NoFurniture" value="total" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="12" name="TileData" x="640" y="80" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="13" name="TileData" x="656" y="80" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="14" name="TileData" x="544" y="96" width="16" height="16">
+   <properties>
+    <property name="NoFurniture" value="total" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="15" name="TileData" x="640" y="96" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="16" name="TileData" x="656" y="96" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="17" name="TileData" x="544" y="112" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="18" name="TileData" x="768" y="112" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="19" name="TileData" x="528" y="128" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="20" name="TileData" x="544" y="128" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="21" name="TileData" x="560" y="128" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="22" name="TileData" x="528" y="144" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="Tree" />
+   </properties>
+  </object>
+  <object id="23" name="TileData" x="544" y="144" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="Tree" />
+   </properties>
+  </object>
+  <object id="24" name="TileData" x="560" y="144" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="Tree" />
+   </properties>
+  </object>
+  <object id="25" name="TileData" x="1104" y="144" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="26" name="TileData" x="1104" y="160" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="27" name="TileData" x="1120" y="160" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="28" name="TileData" x="1136" y="160" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="29" name="TileData" x="1152" y="160" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="30" name="TileData" x="1104" y="176" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="31" name="TileData" x="1120" y="176" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="32" name="TileData" x="1136" y="176" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="33" name="TileData" x="1152" y="176" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="34" name="TileData" x="1104" y="192" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="35" name="TileData" x="1120" y="192" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="36" name="TileData" x="1136" y="192" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="37" name="TileData" x="1152" y="192" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="38" name="TileData" x="1104" y="208" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="39" name="TileData" x="1120" y="208" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="40" name="TileData" x="1136" y="208" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="41" name="TileData" x="1152" y="208" width="16" height="16">
+   <properties>
+    <property name="Buildable" value="f" />
+   </properties>
+  </object>
+  <object id="42" name="TileData" x="2016" y="240" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+   </properties>
+  </object>
+  <object id="43" name="TileData" x="2032" y="240" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="44" name="TileData" x="2016" y="256" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+   </properties>
+  </object>
+  <object id="45" name="TileData" x="2032" y="256" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="46" name="TileData" x="2016" y="272" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+   </properties>
+  </object>
+  <object id="47" name="TileData" x="2032" y="272" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="48" name="TileData" x="2016" y="288" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+   </properties>
+  </object>
+  <object id="49" name="TileData" x="2032" y="288" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="50" name="TileData" x="1872" y="1968" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+   </properties>
+  </object>
+  <object id="51" name="TileData" x="1008" y="2000" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+   </properties>
+  </object>
+  <object id="52" name="TileData" x="1024" y="2000" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="53" name="TileData" x="1040" y="2000" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="54" name="TileData" x="1056" y="2000" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+   </properties>
+  </object>
+  <object id="55" name="TileData" x="1008" y="2016" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="56" name="TileData" x="1024" y="2016" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="57" name="TileData" x="1040" y="2016" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="58" name="TileData" x="1056" y="2016" width="16" height="16">
+   <properties>
+    <property name="NPCBarrier" value="T" />
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="59" name="TileData" x="1024" y="2032" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+  <object id="60" name="TileData" x="1040" y="2032" width="16" height="16">
+   <properties>
+    <property name="NoSpawn" value="All" />
+   </properties>
+  </object>
+ </objectgroup>
+ <layer id="3" name="Buildings" width="128" height="128">
+  <data encoding="base64" compression="zlib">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</data>
+ </layer>
+ <objectgroup id="4" name="Buildings">
+  <object id="61" name="TileData" x="128" y="112" width="16" height="16">
+   <properties>
+    <property name="Action" value="Message &quot;Farm.1&quot;" />
+   </properties>
+  </object>
+ </objectgroup>
+ <layer id="5" name="Paths" width="128" height="128">
+  <data encoding="base64" compression="zlib">
+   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
+  </data>
+ </layer>
+ <objectgroup id="6" name="Paths">
+  <object id="62" name="TileData" x="272" y="160" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="3" />
+   </properties>
+  </object>
+  <object id="63" name="TileData" x="704" y="192" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="5" />
+   </properties>
+  </object>
+  <object id="64" name="TileData" x="560" y="224" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="3" />
+   </properties>
+  </object>
+  <object id="65" name="TileData" x="672" y="224" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="2" />
+   </properties>
+  </object>
+  <object id="66" name="TileData" x="800" y="224" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="1" />
+   </properties>
+  </object>
+  <object id="67" name="TileData" x="560" y="352" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="4" />
+   </properties>
+  </object>
+  <object id="68" name="TileData" x="112" y="384" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="7" />
+   </properties>
+  </object>
+  <object id="69" name="TileData" x="368" y="496" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="1" />
+   </properties>
+  </object>
+  <object id="70" name="TileData" x="608" y="512" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="5" />
+   </properties>
+  </object>
+  <object id="71" name="TileData" x="624" y="512" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="6" />
+   </properties>
+  </object>
+  <object id="72" name="TileData" x="720" y="512" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="6" />
+   </properties>
+  </object>
+  <object id="73" name="TileData" x="1808" y="512" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="7" />
+   </properties>
+  </object>
+  <object id="74" name="TileData" x="1824" y="592" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="2" />
+   </properties>
+  </object>
+  <object id="75" name="TileData" x="272" y="1776" width="16" height="16">
+   <properties>
+    <property name="Order" type="int" value="4" />
+   </properties>
+  </object>
+ </objectgroup>
+ <layer id="7" name="Front" width="128" height="128">
+  <data encoding="base64" compression="zlib">
+   eJzt3clv00AUx3HHSAiJS7kisR3hlBv999h65AQcWI9IZRM79wIFifVeaHugbXqvQEII3ige8TB24qR1nPj3/UhPTlvXHs+4bjJ+M06SJDljcdbinMUzi+cWLyw+Wnyy+JzsrQ/ZfooM219RmTay5VWLaxbXLW5Y3LS4ZbFoccfirsU9i/tZGYIli5cWryxeWyxbvEn+1kFw3uKCxULB+smAY/HqLkNZG/o6KdpPvt58/W5Z9Cy2KxzfqD6WfH/Y/orK9DtbPrZ4YvE0+bcOyuo3WLH4YvHVYtVizWI9+fcc8+dSfv1Bx+LVXYayNvR1UrSffL35+u10kiS12NepcIATMqhM7yzeJ/2/K18HZfUb7GTL7xY/3Lb8OebPpbL1h6m7DGVt6OukbD9+nWls80F23Otw3OF/QayzXrZcyJaD2mzOjvdQyTFX+T/4e8DPqpbBX8NHLYNvw7yNgu+Ns860C+duaIeyc3dQGw/Ty319fsj66Rhl8NfwKmXIq9qG/r1ENOz8rdPP/f3lr/2j/+6dff3lptXpVufvsjcj1y/PX8Pr5N9LHEuT5HRa8w4bEs+FfPTc68Pp/z/zv+fPq82C3x+07abWLVuvl4V/L9FmW9myjs8vs6yuz/UAgOn3rekCAAAaET/PAgAAoP223b0M6PG5aNDjc9Ggx+eiBUdaev8fxXwe4Kh5jGiPkIu2m5w4ALOnKP8TOnz+J/So5H+iGPmf2uoc14nZEMeahfEPszhWBrsTx5oFKf1/cuJYszaP/0K5OF4YgC76AbXRD6iNfkA9Pv+LfkA9Pv+LfkA9Pv9rlub6wt7w+V/QNcffPSCH/C9t5H9pI/9Lm8//umRx2eJKoyXCJPn8r/gsggeNlgiTFvO/8s8iQPuFv/+Y/5V/FgHaL8yTH/O/GPupKeZ/MfZT2ynaHwAAGcz/pYv5v7Tl5/+Clnz+F/O/aQr5X8z/po353/SQ/6WN/C9t5H9pY/4vbcz/hZj/BT0+/4v53/T4/K+A+d/0xPwv5n8DAE30A2ujH1jPontNP7CeJfeafmA9K+41/cDamP8NAAAAaLed4atABPO/aWP+N23M/6aN+d+0MfZTG2M/tTH/mybGf2jzz3+HHj/+A3p4/jsAALq4/6fHj//g/p8eP/6D+396/PgP7v9p4/6fNu7/aeP+n6aLTRcAQCOY/1ubn/+b/j89fv5v+v/0+Pm/6f/T4+f/pv9PT5j/N877Qv+fNvr/tNH/B7TbfJokR9P+XO8xNpouFCbmgLX3a7vOL7uAjhM830HKfHaNj9f847S/nG52nX9jcZvrvZxVa/O1Edr9iLtejLOsuu64269j6Z97ND/B/da9Td/+6xXPgeXO3kXR9rp7uP1xo5uLg679D6TV66JK/TVRB12377cjtv8kxGfNr01h2Sal7jrYzfYf2rqPamyTk51+f2Pd+5lmdddBfvvD2v8PN8k3kw==
+  </data>
+ </layer>
+ <objectgroup id="8" name="Front" />
+ <layer id="9" name="AlwaysFront" width="128" height="128">
+  <data encoding="base64" compression="zlib">
+   eJzt3TlvE0EUwPFZIqUmFXwFUvEVCUfJnRScJRCuAnOU4abg7LlBkKRHpKDgjeyRnyZ7GNvrZ/b9f9ITUryM38zuRo73zUwI9o5LnJA4aZ0ITFyRuCpxzToRmNiQeCjxyDgP2NhfhHBQYl9hnQksfF0M4ZvE90XrTGDlD+fexFmJVYk160Rg4qbELYnb1onAxDOJ5xIvrBOBiU8SnyW+GOcBGzvWCcDUEn9zu7bM+QcAAACATjstcWYQPAPy60bgGZBnTwPPgDz7GHgG5N0p6wQAADN3ROKoxDHrRGDiosQlicvWicDEPYn7Eg+sE4GJNxJvJd5ZJwITmxJbEtvWiQAAAAAAgKmKz3tT/Rd8uh76tV/w6Uno137Bpw+hX/sFf34N/v1tmgWs7WXut2sHOP8AAAAAAHTeYesEAAAAMBN5/Rf7LvqyHob1X2n9N+/K1sDp8ro4qf6L9d98SvVfXVv/rcv37LTo+i/Wf/Mr1X9xz/hE/RfgG+u/+cb6b76x/ptvrP/mG+u/AQAAAEB3sf4XWP/Lp4XBM1/W//KN9b/8Yv0vRKz/5Rv1XwAAAADQbYckVgLrP3l1TuK8xAXrRGDijkRP4q51IjDxUuKVxGvrRGDmh3UCAAAAAACgVcz/APM/fGP+h2/M//CL+R+ImP/hG/M/AAAAAADoLub/+Mb8H3/0Pj/M//FH7/PD/B8f9D3PPj/+6Hu+bp+fedj/3XoP0nnZ/3ua+/Doe75qn59Z7f+e6g3je63O4P3mja65LBuDYvAsdmHMZ7Jl7et7Pra/p9jdftr/vU3rYVhv2PZe89a/R6q0PQZV7Tft7ZX2f5/UWii/BuPPH4dhveH/vtd83se8r1ZjUNV+vOc3an6npP3ftao+NKm6Bt+HYb2h3mtefw/VtA/tv+5Tq48f95yN0se8r22OQV0fR2m/TKwB3JHYlmvkp8TmIPI+bBX9Y3Ir6mdN13h6r/T/9PdQ+rOqzrlX9I9tej2njx/3nCV6nPM+5n1tcwzq+jhK+2ViDeBS1nZVH5o+w1Rdg1X091D6s6rOOfW76fVIj5k+ftJzpsc572Pe1zbHoK6PuV6xu/0ysQZwOTv/VX0Y9TOMvgZDTZ76eyj9WbUs56bXIz1m+vhJz1lZ/qmPeV/bHIO6Po7Sfpm/En/CCQ==
+  </data>
+ </layer>
+ <objectgroup id="10" name="AlwaysFront" />
+ <layer id="11" name="AlwaysFront2" width="128" height="128">
+  <properties>
+   <property name="Draw" value="AlwaysFront" />
+  </properties>
+  <data encoding="base64" compression="zlib">
+   eJzt3bENg0AQBECKBzqADJMTQBm4DNMJV4AlS0bogJ+RNiF4rS4h3KoCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH7pIn12CdLMkSW7BGnWyDu7BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMBN2X8CAAAAgGey/142++9ls/9etk9kyy7BJUxfvh35N9SRJtIeeOPuzr7BlW88RF6RMbtIorNv4Mb8YwdysBYa
+  </data>
+ </layer>
+ <objectgroup id="12" name="AlwaysFront2" />
+</map>

@@ -1,0 +1,13 @@
+{
+   "Name": "(CP) Expanded Normal Farm",
+   "Author": "Nukulartechniker",
+   "Version": "1.0.0",
+   "Description": "A bigger version of the standard farm.",
+   "UniqueID": "Nukulartechniker.ExpandedNormalFarm",
+   "MinimumApiVersion": "4.1.10",
+   "UpdateKeys": [ "GitHub:ccharon/sdw-my-bigger-farm" ],
+   "ContentPackFor": {
+      "UniqueID": "Pathoschild.ContentPatcher",
+      "MinimumVersion": "2.9.0"
+   }
+}

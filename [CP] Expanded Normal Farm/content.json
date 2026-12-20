@@ -1,0 +1,34 @@
+{
+    "Format": "2.9.0",
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/AdditionalFarms",
+            "Entries": {
+                "Nukulartechniker.ExpandedNormalFarm/ExpandedNormalFarm": {
+                    "ID": "Nukulartechniker.ExpandedNormalFarm/ExpandedNormalFarm",
+                    "TooltipStringPath": "Strings/UI:Nukulartechniker_ExpandedNormalFarm",
+                    "MapName": "Nukulartechniker_ExpandedNormalFarm",
+                    "IconTexture": "Mods/Nukulartechniker.ExpandedNormalFarm/Icon"
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Strings/UI",
+            "Entries": {
+                "Nukulartechniker_ExpandedNormalFarm": "Expanded Normal Farm_A bigger version of the standard farm."
+            }
+        },
+        {
+            "Action": "Load",
+            "Target": "Maps/Nukulartechniker_ExpandedNormalFarm",
+            "FromFile": "Assets/Maps/Farm.tmx"
+        },
+        {
+            "Action": "Load",
+            "Target": "Mods/Nukulartechniker.ExpandedNormalFarm/Icon",
+            "FromFile": "Assets/Tilesheets/Icon.png"
+        }
+    ]
+}
